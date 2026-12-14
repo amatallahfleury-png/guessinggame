@@ -1,0 +1,1 @@
+" # Guessing Game Projectrnrn- Date et heure d'éxécution : $(Get-Date)"rn"- Nombre de lignes dans guessinggame.sh : $((Get-Content guessinggame.sh | Measure-Object -Line).Lines)" | Out-File -Encoding utf8 README.md
